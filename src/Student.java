@@ -6,7 +6,7 @@ public class Student {
     private LocalDate dob;    // ✅ Tanggal lahir
     private String address;   // ✅ Alamat
 
-    // === Getter dan Setter ===
+    // === Getter dan Setter === 123
     public String getNim() {
         return nim;
     }
